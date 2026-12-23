@@ -1,7 +1,0 @@
-<?xml version="1.0" ?>
-<LOG_ROOT>
-	<PROJECT NAME="lockSystem">
-		<CBX_INST_ENTRY INSTANCE_NAME="|lockSystem|lock_fsm:u_fsm|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_jhm.tdf"/>
-		<CBX_INST_ENTRY INSTANCE_NAME="|lockSystem|lock_fsm:u_fsm|lpm_divide:Mod0" CBX_FILE_NAME="lpm_divide_q9m.tdf"/>
-	</PROJECT>
-</LOG_ROOT>
